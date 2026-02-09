@@ -1,0 +1,5 @@
+{
+  "name": "RankMaster AI",
+  "description": "An advanced AI-powered SEO analysis tool that evaluates content, identifies high-value keywords, and provides actionable ranking strategies using Google Gemini with Search Grounding.",
+  "requestFramePermissions": []
+}
